@@ -17,8 +17,8 @@ application:
 services:
   flare-app:
     container_name: flare-app
-    # upstream: flintsh/flare:3.2.2
-    image: registry.lazycat.cloud/czyt/flintsh/flare:cf36b54641c203ae
+    # upstream: flintsh/flare:3.3.0
+    image: registry.lazycat.cloud/czyt/flintsh/flare:9f89c6e4c316ef10
     environment:
       - DATABASE_URL=postgresql://flare:{{ stable_secret "db_password" }}@flare-postgres:5432/flare?schema=public
       - NEXTAUTH_URL=https://${LAZYCAT_APP_DOMAIN}
